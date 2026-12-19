@@ -4,7 +4,9 @@
 
 Play a song and watch butterflies move to the melody or a stream of stars flow across your Mac’s Dock. DockGlow lives in the menu bar. Close the panel and the lights keep playing.
 
-![The English panel with Butterflies, Milky Way and Maple](media/en.png)
+![019 Butterflies in Float mode above the Dock](media/dock-butterflies.png)
+
+**019 Butterflies · Float**　Butterflies move to the music above the Dock, leaving the icons in view.
 
 **Requires a Mac with Apple silicon and macOS 14.2 or later.** The interface supports English and Simplified Chinese. For best results, place the Dock at the bottom of the display.
 
@@ -28,11 +30,19 @@ The rows show **003 Meteors, 017 Fireworks and 224 Petal Shower** reacting to th
 
 ## Your first song
 
+![The English panel with Butterflies, Milky Way and Maple](media/en.png)
+
 1. Click the sparkles icon in the menu bar. Choose **Play demo** to try the built-in track without granting system audio access.
 2. Start music in your player, click **Follow system audio** and allow access when macOS asks. Choose **Stop listening** to end analysis.
 3. Select **All**, then press ⌘F to search by name, pinyin or number. Press Return for the first result. Click the heart to keep an effect in **Favorites**.
 
 ## Find a look you like
+
+![038 Maple in Bottom mode with orange leaves drifting between Dock icons](media/dock-maple.png)
+
+**038 Maple · Bottom**　Leaves drift from the branches at either end of the Dock and settle between the icons.
+
+<sub>DockGlow v172.8 rendered the lighting effects in both examples on an AI-edited Dock background.</sub>
 
 | Scene | Search in All | Try this |
 | --- | --- | --- |
