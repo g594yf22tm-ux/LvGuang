@@ -10,10 +10,10 @@ Play a song and watch butterflies move to the melody or a stream of stars flow a
 
 All 520 effects are free, with no account or activation required. This repository hosts guides, previews and releases. The app’s source code is private.
 
-> **The v172.8 pre-release may not open on your Mac**  
+> **DockGlow v172.8 may not open on your Mac**  
 > This build has an ad hoc signature. It lacks Developer ID signing and Apple notarization and failed its Gatekeeper assessment. Read the [installation and verification guide](INSTALL.md) first. Stop if macOS shows a security warning.
 
-[Open the v172.8 pre-release](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8) and choose `DockGlow-v172.8-macOS-arm64.zip` (about 24.7 MB) under **Assets**. This build does not check for updates automatically. Visit [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) for new versions.
+[Open the v172.8 release](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8) and choose `DockGlow-v172.8-macOS-arm64.zip` (about 24.7 MB) under **Assets**. This build does not check for updates automatically. Visit [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) for new versions.
 
 ## One song, three effects
 

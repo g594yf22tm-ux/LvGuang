@@ -2,7 +2,7 @@
 
 [律光](README.md)　·　[DockGlow](README.en.md)　·　[隐私 / Privacy](PRIVACY.md)
 
-## 律光 v172.8 · 免费公开测试版
+## 律光 v172.8 · 免费正式版
 
 适用于 **Apple 芯片的 Mac，macOS 14.2 或更高版本**。请先在「关于本机」中检查芯片和系统版本。此版不支持 Intel Mac。
 
@@ -10,7 +10,7 @@
 
 ### 选对下载文件
 
-打开 [v172.8 测试版发行页](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8)，在 **Assets** 中找到以下两个文件。
+打开 [v172.8 正式版发行页](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8)，在 **Assets** 中找到以下两个文件。
 
 | 文件 | 用途 |
 | --- | --- |
@@ -35,13 +35,13 @@ cd "$HOME/Downloads" && shasum -a 256 -c DockGlow-v172.8-macOS-arm64.zip.sha256
 90afcdc7ec92bb81d415ff89bda941c5e9b6ed04e217608daca49d4faa09f2c7
 ```
 
-## DockGlow 172.8 · Free pre-release
+## DockGlow 172.8 · Free release
 
 **Apple silicon only, macOS 14.2 or later.** Check About This Mac before downloading.
 
 > This build has an ad hoc signature, no Developer ID Application signature and no Apple notarization. It failed the Gatekeeper assessment during packaging. macOS may prevent launch. If a security warning appears, stop and review [Apple’s guidance](https://support.apple.com/en-us/102445). Keep system protections enabled.
 
-1. In the **Assets** section of the [v172.8 pre-release](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8), choose `DockGlow-v172.8-macOS-arm64.zip` (about 24.7 MB). The automatically generated Source code archives contain only repository materials.
+1. In the **Assets** section of the [v172.8 release](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8), choose `DockGlow-v172.8-macOS-arm64.zip` (about 24.7 MB). The automatically generated Source code archives contain only repository materials.
 2. For an integrity check, download the companion `.sha256` file into the same Downloads folder and run the command above. Look for `OK` and compare the digest in the checksum file with the one above. Stop if either check fails. A match verifies file integrity only. It does not establish publisher identity or replace notarization.
 3. Extract the ZIP and move the app to Applications. When upgrading, quit the previous version and replace it in place to retain your settings.
 4. If macOS allows the app to launch, click the sparkles in the menu bar. Choose **Play demo** or **Follow system audio**. If the Dock stays dark, check that it is at the bottom, music is playing and system audio access is enabled under System Settings → Privacy & Security.

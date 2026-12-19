@@ -10,10 +10,10 @@
 
 全部 520 款灯效免费使用，无需注册或激活。仓库提供使用说明、预览与下载入口，应用源码未公开。
 
-> **v172.8 公开测试版可能无法启动**  
+> **v172.8 在部分 Mac 上可能无法启动**  
 > 本版仅有临时签名，没有 Developer ID 签名或 Apple 公证。本次 Gatekeeper 检查未通过，macOS 可能阻止打开。请先看[安装与校验说明](INSTALL.md)，遇到安全警告请暂停安装。
 
-[前往 v172.8 测试版下载页](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8)，在 **Assets** 里选择 `DockGlow-v172.8-macOS-arm64.zip`（约 24.7 MB）。本版不自动检查更新，以后请到 [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) 查看新版。
+[前往 v172.8 正式版下载页](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8)，在 **Assets** 里选择 `DockGlow-v172.8-macOS-arm64.zip`（约 24.7 MB）。本版不自动检查更新，以后请到 [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) 查看新版。
 
 ## 先看三种节奏
 
