@@ -2,11 +2,11 @@
 
 [Installation guide](INSTALL.md)　·　[简体中文](README.md)　·　[All 520 effects](EFFECTS.md)　·　[Release notes](CHANGELOG.md)　·　[Privacy](PRIVACY.md)
 
-DockGlow lights up your Mac’s Dock in time with your music. In **Bottom** mode, the default, Pegasus runs between the icons and blue waves ripple along the lower edge. The effects keep playing when you close the menu bar panel.
+DockGlow lights up your Mac’s Dock in time with your music. **Bottom** is the default. Watch blue waves ripple along the lower edge in Sea Sparkle, then switch to Pixels to see tiny figures jump to the beat. The effects keep playing when you close the menu bar panel.
 
-![Six picks from Popular playing inside the Dock in Bottom mode, from Pegasus to Lovers in the Sky](media/dock-popular.gif)
+![Blue waves, hearts, pixel dancers, golden blossoms, glowing paw prints and a treble clef inside the Dock](media/dock-popular.gif)
 
-**From Popular**　198 Pegasus · 034 Bubbles · 237 Moonlit Duet · 162 Sea Sparkle · 172 Palm Atoll · 516 Lovers in the Sky
+**From Popular**　162 Sea Sparkle · 314 Blushing Hearts · 015 Pixels · 380 Rain of Osmanthus · 442 Footprints of Light · 487 Nocturne in Light
 
 Find all six in **Popular**. To jump straight to Sea Sparkle, choose **All**, press **⌘F**, type **162** and press Return.
 
@@ -23,15 +23,22 @@ All 520 effects are free, with no account or activation required. This repositor
 
 ## Six effects in Bottom mode
 
-Watch butterflies weave between the icons and a dragon glide along the lower edge. [Take a closer look at Butterflies](media/dock-butterflies.png).
+Butterflies weave between the icons, tiny parachutes drift down and cherry blossoms open along the Dock. [Take a closer look at Butterflies](media/dock-butterflies.png).
 
-![Butterflies, a dragon, a whale, petals, an aurora and maple leaves moving through the Dock in Bottom mode](media/dock-live.gif)
+![Butterflies, a sequencer, a Ragdoll cat, parachutes, streams of stars and cherry blossoms in Bottom mode](media/dock-live.gif)
 
-**019** Butterflies · **073** Chinese Dragon · **351** Whale Above the Clouds · **224** Petal Shower · **004** Aurora · **038** Maple
+019 Butterflies · 096 Sequencer · 415 Ragdoll · 455 Parachute Parade · 431 Delta of Stars · 145 Mountain Cherry
 
-## Explore 12 more effects
+## Explore 15 more effects
 
 Open a group below. Try **032** for dancing lions or **008** for piano keys along the lower edge.
+
+<details>
+<summary><strong>From mist to snow</strong>　150 Mist Rainbow, 313 Rain on Glass, 469 First Snow in the Hamlet</summary>
+
+![150 Mist Rainbow, 313 Rain on Glass, 469 First Snow in the Hamlet](media/gallery-weather.jpg)
+
+</details>
 
 <details>
 <summary><strong>After dark</strong>　025 Ringed Planet, 362 Sailing the Crescent, 255 Milky Way</summary>
