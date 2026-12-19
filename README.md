@@ -1,25 +1,46 @@
 # 律光 · DockGlow
 
-[安装须知](INSTALL.md)　·　[English](README.en.md)　·　[520 款灯效目录](EFFECTS.md)　·　[版本说明](CHANGELOG.md)　·　[隐私说明](PRIVACY.md)
+**让 Mac 的 Dock 跟着音乐亮起来。** 520 款免费灯效，默认贴底显示，无需注册。
 
-律光让 Mac 的 Dock 跟着音乐亮起来。默认使用**贴底**模式。选「蓝泪」，海浪沿着图标底边起伏。换成「像素」，一排彩色小人跟着节拍跳起来。收起菜单栏面板，灯效也会继续播放。
+[▶ 15 秒有声演示 · MP4](https://raw.githubusercontent.com/g594yf22tm-ux/LvGuang/main/media/DockGlow-15s.mp4) · [灯效目录](EFFECTS.md) · [English](README.en.md)
 
 ![蓝泪、心露、像素、桂雨、仙踪和夜曲在 Dock 内的贴底演示](media/dock-popular.gif)
 
+**Apple 芯片 · macOS 14.2+ · Dock 须在底部**
+
+> **macOS 可能拦截启动。** v172.8 仅有临时签名，未获 Developer ID 签名或 Apple 公证，未通过本次 Gatekeeper 检查。遇到安全警告请暂停安装，参阅[安装说明](INSTALL.md)。
+
+<a href="https://github.com/g594yf22tm-ux/LvGuang/releases/download/v172.8/DockGlow-v172.8-macOS-arm64.zip"><img src="media/download-zh.png" alt="免费下载律光 Mac 版 · ZIP · 24.7 MB" width="266"></a>
+
+[正式版 v172.8](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8) · [安装与校验](INSTALL.md) · [SHA-256](https://github.com/g594yf22tm-ux/LvGuang/releases/download/v172.8/DockGlow-v172.8-macOS-arm64.zip.sha256)
+
+## 第一次点亮 Dock
+
+1. 打开律光，点击屏幕顶部菜单栏里的**星光图标**。
+2. 在「热门」选 **162 蓝泪**，点「声场试听」。无需系统音频权限，就能听着内置乐段看海浪起伏。
+3. 换上自己的歌，点「跟随系统音乐」。授权后，灯效会跟着 Mac 播放的声音变化。
+
+开启跟随后，视频和通话等声音也会在本机分析。收起面板后跟随仍会继续。点「停止跟随」或退出律光即可结束。[了解隐私](PRIVACY.md)
+
+<details>
+<summary>试听时 Dock 没亮，或者自己的歌没反应？</summary>
+
+- **试听时没亮**　确认 Dock 在屏幕底部，预览区选中「贴底」。Dock 设为自动隐藏时，可暂时关闭自动隐藏再试听。
+- **只有自己的歌没反应**　确认播放器正在播放、已开启「跟随系统音乐」，再检查「系统设置 → 隐私与安全性」中的系统音频权限。
+
+</details>
+
+## 从热门里选一款
+
 **热门精选**　162 蓝泪 · 314 心露 · 015 像素 · 380 桂雨 · 442 仙踪 · 487 夜曲
 
-打开「热门」就能找到这六款。也可以在「全部」里按 **⌘F**，输入三位编号，例如 **162**，按回车切换到「蓝泪」。
+上方动图展示的六款都能在「热门」里找到。切到「全部」，按 **⌘F** 输入编号、中文、拼音或英文，按回车选中第一项。点爱心就能把它留在「收藏」。
 
-灯效由律光 v172.8 渲染，Dock 背景经 AI 编辑。
+[下载有声演示 · 15 秒 · 5.3 MB](https://raw.githubusercontent.com/g594yf22tm-ux/LvGuang/main/media/DockGlow-15s.mp4)，听内置乐段《Orbit》，看蓝泪、像素、蝶舞和桂雨怎样随同一段音乐变化。
 
-**适用于搭载 Apple 芯片、运行 macOS 14.2 或更高版本的 Mac。** 支持简体中文和英文。建议将 Dock 放在屏幕底部。
+![律光的中文控制面板与蝶舞、星河、枫叶三种灯效](media/zh.png)
 
-全部 520 款灯效免费使用，无需注册或激活。仓库提供使用说明、预览与下载入口，应用源码未公开。
-
-> **v172.8 在部分 Mac 上可能无法启动**  
-> 本版仅有临时签名，没有 Developer ID 签名或 Apple 公证。本次 Gatekeeper 检查未通过，macOS 可能阻止打开。请先看[安装与校验说明](INSTALL.md)，遇到安全警告请暂停安装。
-
-[前往 v172.8 正式版下载页](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8)，在 **Assets** 里选择 `DockGlow-v172.8-macOS-arm64.zip`（约 24.7 MB）。本版不自动检查更新，以后请到 [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) 查看新版。
+<sub>灯效由律光 v172.8 渲染，Dock 背景经 AI 编辑。</sub>
 
 ## 同一个 Dock，六种贴底灯效
 
@@ -77,14 +98,6 @@
 
 </details>
 
-## 第一次打开
-
-![律光的中文控制面板与蝶舞、星河、枫叶三种灯效](media/zh.png)
-
-1. 点击菜单栏里的星光图标，选「声场试听」，先听内置乐段，无需开启系统音频权限。
-2. 在音乐播放器里播放歌曲，点击「跟随系统音乐」，按 macOS 提示允许访问系统音频。点击「停止跟随」即可结束分析。
-3. 切到「全部」，按 ⌘F 输入中文、拼音、英文或编号。按回车选择第一款。喜欢当前灯效时点爱心，下次从「收藏」直接打开。
-
 ## 给不同的歌换一盏灯
 
 ![038 枫叶贴底显示，橙红色叶片从 Dock 两端飘落](media/dock-maple.png)
@@ -102,8 +115,12 @@
 - **位置** 全部 520 款灯效都支持贴底。想看和图中一样的效果，在预览区右上角选择「贴底」。
 - **热门与收藏** 随版热门收录 74 款作者精选。首次使用时收藏为空，由你自己选择想留下的灯效。
 
-[查看本版隐私说明](PRIVACY.md)　·　[查看素材署名与许可](CREDITS.md)
+## 你会留下哪一款？
 
-## 哪一款灯效最适合你常听的歌？
+[分享喜欢的灯效编号](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%E5%96%9C%E6%AC%A2%E7%9A%84%E7%81%AF%E6%95%88+%C2%B7+&body=%E6%88%91%E6%9C%80%E5%96%9C%E6%AC%A2%E7%9A%84%E7%81%AF%E6%95%88%E7%BC%96%E5%8F%B7%E6%98%AF+___%0A%E5%B8%B8%E6%90%AD%E9%85%8D%E7%9A%84%E9%9F%B3%E4%B9%90%E9%A3%8E%E6%A0%BC%EF%BC%88%E9%80%89%E5%A1%AB%EF%BC%89%0A%0A%E7%95%99%E8%A8%80%E5%85%AC%E5%BC%80%E5%8F%AF%E8%A7%81%EF%BC%8C%E8%AF%B7%E5%8B%BF%E5%A1%AB%E5%86%99%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%82)，只写三位数字就可以。遇到故障请用[问题反馈](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%5Bv172.8%5D+%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88+%C2%B7+&body=%E9%81%87%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98%EF%BC%9F%E5%B8%8C%E6%9C%9B%E7%9C%8B%E5%88%B0%E4%BB%80%E4%B9%88%E6%95%88%E6%9E%9C%EF%BC%9F%0A%0A%E5%A4%8D%E7%8E%B0%E6%AD%A5%E9%AA%A4%0A1.+%0A%0A%E5%BE%8B%E5%85%89+172.8%EF%BC%88290%EF%BC%89%0AmacOS+%E7%89%88%E6%9C%AC%E5%92%8C%E8%8A%AF%E7%89%87%0ADock+%E4%BD%8D%E7%BD%AE%E4%B8%8E%E8%87%AA%E5%8A%A8%E9%9A%90%E8%97%8F%E7%8A%B6%E6%80%81%0A%E7%81%AF%E6%95%88%E7%BC%96%E5%8F%B7%E3%80%81%E5%A3%B0%E5%9C%BA%E8%AF%95%E5%90%AC%E6%88%96%E8%B7%9F%E9%9A%8F%E7%B3%BB%E7%BB%9F%E9%9F%B3%E4%B9%90%0A%0A%E5%8F%8D%E9%A6%88%E5%85%AC%E5%BC%80%E5%8F%AF%E8%A7%81%EF%BC%8C%E8%AF%B7%E5%8B%BF%E9%99%84%E4%B8%8A%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%81%E5%BD%95%E9%9F%B3%E6%88%96%E6%9C%AA%E6%89%93%E7%A0%81%E7%9A%84%E6%88%AA%E5%9B%BE%E3%80%82)。两种留言都会公开，请隐去个人信息。
 
-欢迎[告诉我灯效编号，或反馈使用问题](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%5Bv172.8%5D+&body=%E4%BD%A0%E8%AF%95%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F%E4%BD%93%E9%AA%8C%E5%A6%82%E4%BD%95%EF%BC%9F%0A%0A%E5%BE%8B%E5%85%89+172.8%EF%BC%88290%EF%BC%89%0AmacOS+%E7%89%88%E6%9C%AC%E5%92%8C+Mac+%E8%8A%AF%E7%89%87%0A%E7%81%AF%E6%95%88%E7%BC%96%E5%8F%B7%EF%BC%88%E5%8F%AF%E9%80%89%EF%BC%89%0A%E9%87%8D%E7%8E%B0%E6%AD%A5%E9%AA%A4%EF%BC%88%E5%A6%82%E6%9C%89%EF%BC%89%0A%0A%E5%8F%8D%E9%A6%88%E5%85%AC%E5%BC%80%E5%8F%AF%E8%A7%81%EF%BC%8C%E8%AF%B7%E5%8B%BF%E9%99%84%E4%B8%8A%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%81%E5%BD%95%E9%9F%B3%E6%88%96%E6%9C%AA%E6%89%93%E7%A0%81%E7%9A%84%E6%88%AA%E5%9B%BE%E3%80%82)。如果律光陪你听完了一首喜欢的歌，也可以在页面右上角点亮 **Star**。支持完全自愿，所有灯效都可以直接使用。
+喜欢律光的话，欢迎在页面右上角点亮 **Star**。支持完全自愿，所有灯效均可免费使用。
+
+本仓库提供应用下载和展示资料，应用源码未公开。v172.8 不自动检查更新，可到 [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) 查看新版。
+
+[版本说明](CHANGELOG.md)　·　[隐私说明](PRIVACY.md)　·　[素材署名与许可](CREDITS.md)

@@ -1,25 +1,46 @@
 # DockGlow · 律光
 
-[Installation guide](INSTALL.md)　·　[简体中文](README.md)　·　[All 520 effects](EFFECTS.md)　·　[Release notes](CHANGELOG.md)　·　[Privacy](PRIVACY.md)
+**Light up your Mac’s Dock to the beat of your music.** All 520 effects are free. Bottom mode is the default. No account required.
 
-DockGlow lights up your Mac’s Dock in time with your music. **Bottom** is the default. Watch blue waves ripple along the lower edge in Sea Sparkle, then switch to Pixels to see tiny figures jump to the beat. The effects keep playing when you close the menu bar panel.
+[▶ 15s audio demo · MP4](https://raw.githubusercontent.com/g594yf22tm-ux/LvGuang/main/media/DockGlow-15s.mp4) · [All effects](EFFECTS.md) · [简体中文](README.md)
 
 ![Blue waves, hearts, pixel dancers, golden blossoms, glowing paw prints and a treble clef inside the Dock](media/dock-popular.gif)
 
+**Apple silicon · macOS 14.2+ · Dock at the bottom of the screen**
+
+> **macOS may block launch.** The v172.8 build has an ad hoc signature, lacks Developer ID signing and Apple notarization, and failed its Gatekeeper check. If you see a security warning, stop and read the [installation guide](INSTALL.md#english).
+
+<a href="https://github.com/g594yf22tm-ux/LvGuang/releases/download/v172.8/DockGlow-v172.8-macOS-arm64.zip"><img src="media/download-en.png" alt="Download DockGlow for Mac · ZIP · 24.7 MB" width="282"></a>
+
+[v172.8](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8) · [Install and verify](INSTALL.md#english) · [SHA-256](https://github.com/g594yf22tm-ux/LvGuang/releases/download/v172.8/DockGlow-v172.8-macOS-arm64.zip.sha256)
+
+## Light up your Dock
+
+1. Open DockGlow and click the **sparkles icon** in the menu bar at the top of the screen.
+2. Choose **162 Sea Sparkle** in **Popular** and click **Play demo**. Watch the waves ripple to the built-in track without granting system audio access.
+3. Play your own song and click **Follow system audio**. Allow access when prompted to see the lights respond to your Mac’s sound.
+
+While this mode is active, DockGlow processes system audio locally, including sound from videos and calls. Closing the panel keeps it running. Click **Stop listening** or quit DockGlow to end the session. [Privacy](PRIVACY.md)
+
+<details>
+<summary>Dock still dark or your song has no effect?</summary>
+
+- **No lights during the demo** — Place the Dock at the bottom of the screen and select **Bottom** in the preview. If the Dock hides automatically, try turning off auto-hide temporarily.
+- **Only the demo works** — Check that your player is playing and **Follow system audio** is active. Check DockGlow’s system audio permission in **System Settings → Privacy & Security**.
+
+</details>
+
+## Start with Popular
+
 **From Popular**　162 Sea Sparkle · 314 Blushing Hearts · 015 Pixels · 380 Rain of Osmanthus · 442 Footprints of Light · 487 Nocturne in Light
 
-Find all six in **Popular**. To jump straight to Sea Sparkle, choose **All**, press **⌘F**, type **162** and press Return.
+Find all six previews above in **Popular**. In **All**, press **⌘F** to search by name, pinyin or three-digit ID. Press Return for the first result. Click the heart to add it to **Favorites**.
 
-DockGlow v172.8 rendered the effects on an AI-edited Dock background.
+[Download the demo with sound · 15 seconds · 5.3 MB](https://raw.githubusercontent.com/g594yf22tm-ux/LvGuang/main/media/DockGlow-15s.mp4) to see Sea Sparkle, Pixels, Butterflies and Rain of Osmanthus respond to the same built-in track, *Orbit*.
 
-**Requires a Mac with Apple silicon and macOS 14.2 or later.** The interface supports English and Simplified Chinese. For best results, place the Dock at the bottom of the display.
+![The English panel with Butterflies, Milky Way and Maple](media/en.png)
 
-All 520 effects are free, with no account or activation required. This repository hosts guides, previews and releases. The app’s source code is private.
-
-> **DockGlow v172.8 may not open on your Mac**  
-> This build has an ad hoc signature. It lacks Developer ID signing and Apple notarization and failed its Gatekeeper assessment. Read the [installation and verification guide](INSTALL.md) first. Stop if macOS shows a security warning.
-
-[Open the v172.8 release](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8) and choose `DockGlow-v172.8-macOS-arm64.zip` (about 24.7 MB) under **Assets**. This build does not check for updates automatically. Visit [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) for new versions.
+<sub>DockGlow v172.8 rendered the lights. The Dock background was edited with AI.</sub>
 
 ## Six effects in Bottom mode
 
@@ -77,14 +98,6 @@ This silent loop shows how three effects respond to the same music. Dock icons a
 
 </details>
 
-## Your first song
-
-![The English panel with Butterflies, Milky Way and Maple](media/en.png)
-
-1. Click the sparkles icon in the menu bar. Choose **Play demo** to try the built-in track without granting system audio access.
-2. Start music in your player, click **Follow system audio** and allow access when macOS asks. Choose **Stop listening** to end analysis.
-3. Select **All**, then press ⌘F to search by name, pinyin or number. Press Return for the first result. Click the heart to keep an effect in **Favorites**.
-
 ## Find a look you like
 
 ![038 Maple in Bottom mode with orange leaves drifting between Dock icons](media/dock-maple.png)
@@ -102,8 +115,12 @@ This silent loop shows how three effects respond to the same music. Dock icons a
 
 **Popular** includes 74 selections from the creator. **Favorites** starts empty and belongs to you.
 
-[Privacy](PRIVACY.md)　·　[Artwork and photo credits](CREDITS.md)
+## Which effect would you keep?
 
-## Which effect suits your favorite song?
+[Share your favorite](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=Favorite+effect+%C2%B7+&body=My+favorite+effect+is+%23___%0AMusic+I+pair+it+with+%28optional%29%0A%0AThis+post+is+public.+Please+leave+out+personal+details.) with just the three-digit ID, or [report a problem](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%5Bv172.8%5D+Problem+-+&body=What+happened%3F+What+did+you+expect%3F%0A%0ASteps+to+reproduce%0A1.+%0A%0ADockGlow+172.8+%28290%29%0AmacOS+version+and+chip%0ADock+position+and+auto-hide%0AEffect+ID+and+mode+%28demo+or+system+audio%29%0A%0APublic+issue.+Please+omit+personal+details%2C+recordings+and+unredacted+screenshots.). Both forms post publicly. Please leave out personal details.
 
-[Share the effect number or report a problem](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%5Bv172.8%5D+&body=What+did+you+try%2C+and+what+did+you+notice%3F%0A%0ADockGlow+172.8+%28290%29%0AmacOS+version+and+Mac+chip%0AEffect+number%2C+if+relevant%0AHow+to+reproduce%2C+if+relevant%0A%0APlease+omit+personal+information%2C+recordings+and+unredacted+screenshots.). If you enjoy DockGlow, you can also give it a **Star** on GitHub. Support is optional. All effects are available to everyone.
+If you enjoy DockGlow, a **Star** helps others find it. Support is optional. All effects are free.
+
+This repository provides downloads and documentation. The app’s source code is private. This build does not check for updates automatically. Visit [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) for new versions.
+
+[Release notes](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Credits](CREDITS.md)
