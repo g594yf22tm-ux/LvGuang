@@ -1,8 +1,8 @@
 # DockGlow · 律光
 
-**Light up your Mac’s Dock to the beat of your music.** All 520 effects are free. Bottom mode is the default. No account required.
+**Make your Mac’s Dock dance to the music.** All 520 effects are free. No account required. Bottom mode is the default.
 
-[▶ 15s audio demo · MP4](https://raw.githubusercontent.com/g594yf22tm-ux/LvGuang/main/media/DockGlow-15s.mp4) · [All effects](EFFECTS.md) · [简体中文](README.md)
+[Effects in the clips](#effects-in-the-clips) · [Effect catalog](EFFECTS.md) · [简体中文](README.md)
 
 ![Blue waves, hearts, pixel dancers, golden blossoms, glowing paw prints and a treble clef inside the Dock](media/dock-popular.gif)
 
@@ -14,11 +14,14 @@
 
 [v172.8](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8) · [Install and verify](INSTALL.md#english) · [SHA-256](https://github.com/g594yf22tm-ux/LvGuang/releases/download/v172.8/DockGlow-v172.8-macOS-arm64.zip.sha256)
 
-## Light up your Dock
+## Effects in the clips
 
-1. Open DockGlow and click the **sparkles icon** in the menu bar at the top of the screen.
-2. Choose **162 Sea Sparkle** in **Popular** and click **Play demo**. Watch the waves ripple to the built-in track without granting system audio access.
-3. Play your own song and click **Follow system audio**. Allow access when prompted to see the lights respond to your Mac’s sound.
+- **One song, three effects** · 015 Pixels · 162 Sea Sparkle · 019 Butterflies
+- **Winter nights** · 469 First Snow in the Hamlet · 255 Milky Way · 025 Ringed Planet
+
+1. Open DockGlow, click the **sparkles icon** in the menu bar and select **All**.
+2. Press **⌘F**, enter a three-digit ID and press Return. Try **469** for a snowy village. Click **Play demo** to use the built-in track without granting system audio access.
+3. To try your own song, start your player, select **Follow system audio** and grant access when prompted.
 
 While this mode is active, DockGlow processes system audio locally, including sound from videos and calls. Closing the panel keeps it running. Click **Stop listening** or quit DockGlow to end the session. [Privacy](PRIVACY.md)
 
@@ -34,9 +37,9 @@ While this mode is active, DockGlow processes system audio locally, including so
 
 **From Popular**　162 Sea Sparkle · 314 Blushing Hearts · 015 Pixels · 380 Rain of Osmanthus · 442 Footprints of Light · 487 Nocturne in Light
 
-Find all six previews above in **Popular**. In **All**, press **⌘F** to search by name, pinyin or three-digit ID. Press Return for the first result. Click the heart to add it to **Favorites**.
+All six effects in the first animation are in **Popular**. Pick **162 Sea Sparkle** and click **Play demo** to see the waves. Click the heart to save an effect to **Favorites**. Search also accepts names and pinyin.
 
-[Download the demo with sound · 15 seconds · 5.3 MB](https://raw.githubusercontent.com/g594yf22tm-ux/LvGuang/main/media/DockGlow-15s.mp4) to see Sea Sparkle, Pixels, Butterflies and Rain of Osmanthus respond to the same built-in track, *Orbit*.
+[Download the MP4 demo with sound · 15 seconds · 5.3 MB](https://raw.githubusercontent.com/g594yf22tm-ux/LvGuang/main/media/DockGlow-15s.mp4) to see Sea Sparkle, Pixels, Butterflies and Rain of Osmanthus respond to the same built-in track, *Orbit*.
 
 ![The English panel with Butterflies, Milky Way and Maple](media/en.png)
 
