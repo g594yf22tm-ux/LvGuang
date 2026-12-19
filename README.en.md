@@ -2,9 +2,9 @@
 
 [Installation guide](INSTALL.md)　·　[简体中文](README.md)　·　[All 520 effects](EFFECTS.md)　·　[Release notes](CHANGELOG.md)　·　[Privacy](PRIVACY.md)
 
-Play a song and watch Pegasus gallop along your Mac’s Dock. Switch to Sea Sparkle for blue waves that rise and fall with the beat. DockGlow keeps the lights moving when you close the menu bar panel.
+DockGlow lights up your Mac’s Dock in time with your music. In **Bottom** mode, the default, Pegasus runs between the icons and blue waves ripple along the lower edge. The effects keep playing when you close the menu bar panel.
 
-![Six effects from Popular playing above the Dock, from Pegasus to Lovers in the Sky](media/dock-popular.gif)
+![Six picks from Popular playing inside the Dock in Bottom mode, from Pegasus to Lovers in the Sky](media/dock-popular.gif)
 
 **From Popular**　198 Pegasus · 034 Bubbles · 237 Moonlit Duet · 162 Sea Sparkle · 172 Palm Atoll · 516 Lovers in the Sky
 
@@ -21,14 +21,13 @@ All 520 effects are free, with no account or activation required. This repositor
 
 [Open the v172.8 release](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8) and choose `DockGlow-v172.8-macOS-arm64.zip` (about 24.7 MB) under **Assets**. This build does not check for updates automatically. Visit [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) for new versions.
 
-## Where do the lights appear?
+## Six effects in Bottom mode
 
-Choose **Float** to watch butterflies fly above the Dock. Choose **Bottom** to let maple leaves drift between the icons. Look for the setting in the top right of the animation.
+Watch butterflies weave between the icons and a dragon glide along the lower edge. [Take a closer look at Butterflies](media/dock-butterflies.png).
 
-![Butterflies, a dragon, a whale, petals and an aurora appear above the Dock, then maple leaves fall between the icons](media/dock-live.gif)
+![Butterflies, a dragon, a whale, petals, an aurora and maple leaves moving through the Dock in Bottom mode](media/dock-live.gif)
 
-**Float**　019 Butterflies · 073 Chinese Dragon · 351 Whale Above the Clouds · 224 Petal Shower · 004 Aurora  
-**Bottom**　038 Maple　·　[View a still of Butterflies](media/dock-butterflies.png)
+**019** Butterflies · **073** Chinese Dragon · **351** Whale Above the Clouds · **224** Petal Shower · **004** Aurora · **038** Maple
 
 ## Explore 12 more effects
 
@@ -88,11 +87,11 @@ This silent loop shows how three effects respond to the same music. Dock icons a
 | Scene | Search in All | Try this |
 | --- | --- | --- |
 | Stars between the icons | 255 Milky Way | Lower the brightness for a quieter look |
-| Wings passing over the Dock | 019 Butterflies | Vary the number of butterflies and their flight speed |
+| Butterflies between the icons | 019 Butterflies | Vary the number of butterflies and their flight speed |
 | Leaves drifting from a branch | 038 Maple | Choose the Maple palette and slow the fall |
 | A cat playing with a toy | 415 Ragdoll | Switch between illustrated and photo modes |
 
-**Auto width** follows the Dock as its size changes. Turn Auto off to set your own width. All effects start at the bottom. **Float** is available on 434 effects and follows the straight top edge when Auto is on. The other 86 stay inside the Dock.
+**Auto width** follows the Dock as its size changes. Turn Auto off to set your own width. All 520 effects support **Bottom** mode. To match the previews, select **Bottom** in the top right of the preview panel.
 
 **Popular** includes 74 selections from the creator. **Favorites** starts empty and belongs to you.
 
