@@ -2,11 +2,15 @@
 
 [安装须知](INSTALL.md)　·　[English](README.en.md)　·　[520 款灯效目录](EFFECTS.md)　·　[版本说明](CHANGELOG.md)　·　[隐私说明](PRIVACY.md)
 
-打开一首歌，看看蝴蝶怎样随旋律振翅，或让一条星河从 Mac 的 Dock 上缓缓流过。律光住在菜单栏里，合上控制面板，灯效仍会随音乐变化。
+放一首歌，看天马沿着 Mac 的 Dock 奔跑，再换成一片随节拍起伏的蓝色海浪。律光常驻菜单栏，收起面板后，灯效仍会跟着音乐变化。
 
-![019 蝶舞悬浮在 Dock 上方，蓝紫色蝴蝶随音乐振翅](media/dock-butterflies.png)
+![「热门」里的天马、泡泡、双舞、蓝泪、椰岛和鹊桥依次出现在 Dock 上方](media/dock-popular.gif)
 
-**019 蝶舞 · 悬浮**　蝴蝶在 Dock 上方飞舞，图标始终清晰可见。
+**热门精选**　198 天马 · 034 泡泡 · 237 双舞 · 162 蓝泪 · 172 椰岛 · 516 鹊桥
+
+打开「热门」就能找到这六款。也可以在「全部」里按 **⌘F**，输入三位编号，例如 **162**，按回车切换到「蓝泪」。
+
+灯效由律光 v172.8 渲染，Dock 背景经 AI 编辑。
 
 **适用于搭载 Apple 芯片、运行 macOS 14.2 或更高版本的 Mac。** 支持简体中文和英文。建议将 Dock 放在屏幕底部。
 
@@ -17,12 +21,51 @@
 
 [前往 v172.8 正式版下载页](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8)，在 **Assets** 里选择 `DockGlow-v172.8-macOS-arm64.zip`（约 24.7 MB）。本版不自动检查更新，以后请到 [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) 查看新版。
 
-## 先看三种节奏
+## 灯效可以放在哪里？
 
-动图从上到下依次是 **003 流星、017 烟花、224 花雨**。三款灯效根据同一段音乐渲染，隐去 Dock 图标，方便比较轨迹。点开前请留意，烟花会出现短暂闪光。
+选「悬浮」，蝴蝶会从 Dock 上方飞过。选「贴底」，枫叶会飘进图标之间。留意动图右上角的位置标记。
+
+![同一个 Dock 上依次出现蝶舞、游龙、云鲸、花雨、极光和枫叶](media/dock-live.gif)
+
+**悬浮**　019 蝶舞 · 073 游龙 · 351 云鲸 · 224 花雨 · 004 极光  
+**贴底**　038 枫叶　·　[查看蝶舞静态图](media/dock-butterflies.png)
+
+## 再看 12 款灯效
+
+点开喜欢的一组，就能看到每款在 Dock 上的样子。喜欢热闹可以试试 **032 醒狮**，听钢琴曲时可以换上 **008 琴键**。
 
 <details>
-<summary>展开无声动态预览</summary>
+<summary><strong>星空与月色</strong>　025 星环、362 夜航、255 星河</summary>
+
+![025 星环、362 夜航、255 星河](media/gallery-night.jpg)
+
+</details>
+
+<details>
+<summary><strong>鹤舞与灯火</strong>　028 飞鹤、032 醒狮、053 祈愿</summary>
+
+![028 飞鹤、032 醒狮、053 祈愿](media/gallery-festival.jpg)
+
+</details>
+
+<details>
+<summary><strong>林间微光</strong>　005 流萤、271 萤森、354 莲灯</summary>
+
+![005 流萤、271 萤森、354 莲灯](media/gallery-forest.jpg)
+
+</details>
+
+<details>
+<summary><strong>藏在图标间</strong>　008 琴键、021 水母、267 垂樱</summary>
+
+![008 琴键、021 水母、267 垂樱](media/gallery-dock.jpg)
+
+</details>
+
+<details>
+<summary><strong>同一首歌，三种节奏</strong>　003 流星、017 烟花、224 花雨（含短暂闪光）</summary>
+
+三款灯效由同一段音乐驱动。动图没有声音，隐藏了 Dock 图标，方便对比轨迹。烟花会出现短暂闪光。
 
 ![流星划过，烟花依次绽放，花瓣随风飘落](media/preview.gif)
 
@@ -41,8 +84,6 @@
 ![038 枫叶贴底显示，橙红色叶片从 Dock 两端飘落](media/dock-maple.png)
 
 **038 枫叶 · 贴底**　叶片从两侧枝头飘落，穿过图标之间的空隙。
-
-<sub>两张 Dock 示意图均由律光 v172.8 渲染灯效，Dock 背景经 AI 编辑。</sub>
 
 | 想看到的画面 | 在「全部」里搜索 | 可以这样调 |
 | --- | --- | --- |

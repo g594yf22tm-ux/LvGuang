@@ -2,11 +2,15 @@
 
 [Installation guide](INSTALL.md)　·　[简体中文](README.md)　·　[All 520 effects](EFFECTS.md)　·　[Release notes](CHANGELOG.md)　·　[Privacy](PRIVACY.md)
 
-Play a song and watch butterflies move to the melody or a stream of stars flow across your Mac’s Dock. DockGlow lives in the menu bar. Close the panel and the lights keep playing.
+Play a song and watch Pegasus gallop along your Mac’s Dock. Switch to Sea Sparkle for blue waves that rise and fall with the beat. DockGlow keeps the lights moving when you close the menu bar panel.
 
-![019 Butterflies in Float mode above the Dock](media/dock-butterflies.png)
+![Six effects from Popular playing above the Dock, from Pegasus to Lovers in the Sky](media/dock-popular.gif)
 
-**019 Butterflies · Float**　Butterflies move to the music above the Dock, leaving the icons in view.
+**From Popular**　198 Pegasus · 034 Bubbles · 237 Moonlit Duet · 162 Sea Sparkle · 172 Palm Atoll · 516 Lovers in the Sky
+
+Find all six in **Popular**. To jump straight to Sea Sparkle, choose **All**, press **⌘F**, type **162** and press Return.
+
+DockGlow v172.8 rendered the effects on an AI-edited Dock background.
 
 **Requires a Mac with Apple silicon and macOS 14.2 or later.** The interface supports English and Simplified Chinese. For best results, place the Dock at the bottom of the display.
 
@@ -17,12 +21,51 @@ All 520 effects are free, with no account or activation required. This repositor
 
 [Open the v172.8 release](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8) and choose `DockGlow-v172.8-macOS-arm64.zip` (about 24.7 MB) under **Assets**. This build does not check for updates automatically. Visit [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) for new versions.
 
-## One song, three effects
+## Where do the lights appear?
 
-The rows show **003 Meteors, 017 Fireworks and 224 Petal Shower** reacting to the same music. Dock icons are hidden so you can see the paths. Fireworks contains brief flashes.
+Choose **Float** to watch butterflies fly above the Dock. Choose **Bottom** to let maple leaves drift between the icons. Look for the setting in the top right of the animation.
+
+![Butterflies, a dragon, a whale, petals and an aurora appear above the Dock, then maple leaves fall between the icons](media/dock-live.gif)
+
+**Float**　019 Butterflies · 073 Chinese Dragon · 351 Whale Above the Clouds · 224 Petal Shower · 004 Aurora  
+**Bottom**　038 Maple　·　[View a still of Butterflies](media/dock-butterflies.png)
+
+## Explore 12 more effects
+
+Open a group below. Try **032** for dancing lions or **008** for piano keys along the lower edge.
 
 <details>
-<summary>Show the silent animation</summary>
+<summary><strong>After dark</strong>　025 Ringed Planet, 362 Sailing the Crescent, 255 Milky Way</summary>
+
+![025 Ringed Planet, 362 Sailing the Crescent, 255 Milky Way](media/gallery-night.jpg)
+
+</details>
+
+<details>
+<summary><strong>Festive nights</strong>　028 Cranes, 032 Lion Dance, 053 Sky Lanterns</summary>
+
+![028 Cranes, 032 Lion Dance, 053 Sky Lanterns](media/gallery-festival.jpg)
+
+</details>
+
+<details>
+<summary><strong>Woodland lights</strong>　005 Fireflies, 271 Firefly Woods, 354 Floating Lotus Lamps</summary>
+
+![005 Fireflies, 271 Firefly Woods, 354 Floating Lotus Lamps](media/gallery-forest.jpg)
+
+</details>
+
+<details>
+<summary><strong>Between the icons</strong>　008 Piano, 021 Jellyfish, 267 Weeping Cherry</summary>
+
+![008 Piano, 021 Jellyfish, 267 Weeping Cherry](media/gallery-dock.jpg)
+
+</details>
+
+<details>
+<summary><strong>One song, three effects</strong>　003 Meteors, 017 Fireworks, 224 Petal Shower · brief flashes</summary>
+
+This silent loop shows how three effects respond to the same music. Dock icons are hidden so you can compare their paths. Fireworks contains brief flashes.
 
 ![Meteors streak by, fireworks bloom and petals drift down](media/preview.gif)
 
@@ -41,8 +84,6 @@ The rows show **003 Meteors, 017 Fireworks and 224 Petal Shower** reacting to th
 ![038 Maple in Bottom mode with orange leaves drifting between Dock icons](media/dock-maple.png)
 
 **038 Maple · Bottom**　Leaves drift from the branches at either end of the Dock and settle between the icons.
-
-<sub>DockGlow v172.8 rendered the lighting effects in both examples on an AI-edited Dock background.</sub>
 
 | Scene | Search in All | Try this |
 | --- | --- | --- |
