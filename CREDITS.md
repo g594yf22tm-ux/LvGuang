@@ -2,7 +2,7 @@
 
 [中文主页](README.md)　·　[English](README.en.md)
 
-律光包含插画和实拍两种猫咪外观。插画结合 AI 辅助素材与程序绘制，实拍模式使用下列 14 张照片。下表第一列为 V172.8 搜索编号，第二列为应用内署名文件沿用的原始素材编号。
+律光包含插画和实拍两种猫咪外观。插画结合 AI 辅助素材与程序绘制，实拍模式使用下列 14 张照片。下表第一列为 V173.1 搜索编号，第二列为应用内署名文件沿用的原始素材编号。
 
 The illustrated cats combine AI-assisted artwork and procedural drawing. Photo mode uses the 14 credited images below. The first column is the current search number and the second is the original photo asset number.
 
