@@ -2,17 +2,28 @@
 
 **Make your Mac’s Dock dance to the music.** All 520 effects are free. No account required. Bottom mode is the default.
 
-[Effects in the clips](#effects-in-the-clips) · [Effect catalog](EFFECTS.md) · [简体中文](README.md)
+[At login](#follow-music-at-login) · [In the clips](#effects-in-the-clips) · [Catalog](EFFECTS.md) · [简体中文](README.md)
 
 ![Blue waves, hearts, pixel dancers, golden blossoms, glowing paw prints and a treble clef inside the Dock](media/dock-popular.gif)
 
 **Apple silicon · macOS 14.2+ · Dock at the bottom of the screen**
 
-> **macOS may block launch.** The v172.8 build has an ad hoc signature, lacks Developer ID signing and Apple notarization, and failed its Gatekeeper check. If you see a security warning, stop and read the [installation guide](INSTALL.md#english).
+> **macOS may block launch.** The v173.1 build has an ad hoc signature, lacks Developer ID signing and Apple notarization, and failed its Gatekeeper check. If you see a security warning, stop and read the [installation guide](INSTALL.md#english).
 
-<a href="https://github.com/g594yf22tm-ux/LvGuang/releases/download/v172.8/DockGlow-v172.8-macOS-arm64.zip"><img src="media/download-en.png" alt="Download DockGlow for Mac · ZIP · 24.7 MB" width="282"></a>
+<a href="https://github.com/g594yf22tm-ux/LvGuang/releases/download/v173.1/DockGlow-v173.1-macOS-arm64.zip"><img src="media/download-en.png" alt="Download DockGlow for Mac · ZIP · 24.7 MB" width="282"></a>
 
-[v172.8](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v172.8) · [Install and verify](INSTALL.md#english) · [SHA-256](https://github.com/g594yf22tm-ux/LvGuang/releases/download/v172.8/DockGlow-v172.8-macOS-arm64.zip.sha256)
+[v173.1](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v173.1) · [Install and verify](INSTALL.md#english) · [SHA-256](https://github.com/g594yf22tm-ux/LvGuang/releases/download/v173.1/DockGlow-v173.1-macOS-arm64.zip.sha256)
+
+## Follow music at login
+
+Click the sparkles icon in the menu bar. At the bottom of the panel, turn on **Open at Login & Follow System Audio**. It’s off by default. Once you approve the login item and grant audio access, DockGlow follows your music immediately and again at sign-in with your last effect. A manual launch still starts with a silent preview.
+
+- Already added DockGlow to your login items? Select **Link Audio** to opt in.
+- **Stop listening** ends just this session. Turning off the switch prevents future automatic launches and leaves the current session running.
+
+System audio can include videos and calls. DockGlow analyzes it on your Mac. [Login settings and permissions](INSTALL.md#follow-music-at-login) · [Privacy](PRIVACY.md)
+
+![The new switch at the bottom of the v173.1 panel, next to Butterflies, Milky Way and Maple](media/en.png)
 
 ## Effects in the clips
 
@@ -41,9 +52,7 @@ All six effects in the first animation are in **Popular**. Pick **162 Sea Sparkl
 
 [Download the MP4 demo with sound · 15 seconds · 5.3 MB](https://raw.githubusercontent.com/g594yf22tm-ux/LvGuang/main/media/DockGlow-15s.mp4) to see Sea Sparkle, Pixels, Butterflies and Rain of Osmanthus respond to the same built-in track, *Orbit*.
 
-![The English panel with Butterflies, Milky Way and Maple](media/en.png)
-
-<sub>DockGlow v172.8 rendered the lights. The Dock background was edited with AI.</sub>
+<sub>The effects were rendered in DockGlow. The Dock background was edited with AI.</sub>
 
 ## Six effects in Bottom mode
 
@@ -120,7 +129,7 @@ This silent loop shows how three effects respond to the same music. Dock icons a
 
 ## Which effect would you keep?
 
-[Share your favorite](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=Favorite+effect+%C2%B7+&body=My+favorite+effect+is+%23___%0AMusic+I+pair+it+with+%28optional%29%0A%0AThis+post+is+public.+Please+leave+out+personal+details.) with just the three-digit ID, or [report a problem](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%5Bv172.8%5D+Problem+-+&body=What+happened%3F+What+did+you+expect%3F%0A%0ASteps+to+reproduce%0A1.+%0A%0ADockGlow+172.8+%28290%29%0AmacOS+version+and+chip%0ADock+position+and+auto-hide%0AEffect+ID+and+mode+%28demo+or+system+audio%29%0A%0APublic+issue.+Please+omit+personal+details%2C+recordings+and+unredacted+screenshots.). Both forms post publicly. Please leave out personal details.
+[Share your favorite](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=Favorite+effect+%C2%B7+&body=My+favorite+effect+is+%23___%0AMusic+I+pair+it+with+%28optional%29%0A%0AThis+post+is+public.+Please+leave+out+personal+details.) with just the three-digit ID, or [report a problem](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%5Bv173.1%5D+Problem+-+&body=What+happened%3F+What+did+you+expect%3F%0A%0ASteps+to+reproduce%0A1.+%0A%0ADockGlow+173.1+%28293%29%0AmacOS+version+and+chip%0ADock+position+and+auto-hide%0AEffect+ID+and+mode+%28demo+or+system+audio%29%0A%0APublic+issue.+Please+omit+personal+details%2C+recordings+and+unredacted+screenshots.). Both forms post publicly. Please leave out personal details.
 
 If you enjoy DockGlow, a **Star** helps others find it. Support is optional. All effects are free.
 
