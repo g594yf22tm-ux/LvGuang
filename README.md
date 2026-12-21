@@ -1,4 +1,4 @@
-# 律光 DockGlow｜Mac Dock 音乐灯效 最终发行版
+# 律光 DockGlow｜Mac Dock 音乐灯效 发行版
 
 **让 Mac 的 Dock 跟着音乐跳舞。** 520 款灯效免费使用，默认贴底，无需注册。
 
