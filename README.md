@@ -1,6 +1,8 @@
-# 律光 · DockGlow
+# 律光 DockGlow｜Mac Dock 音乐灯效 最终发行版
 
 **让 Mac 的 Dock 跟着音乐跳舞。** 520 款灯效免费使用，默认贴底，无需注册。
+
+**[最新正式版 v173.1](https://github.com/g594yf22tm-ux/LvGuang/releases/latest)** 支持「[开机自动启动并跟随系统音乐](#登录时自动跟随)」。开启后，下次登录 Mac 时，律光会用上次选的灯效跟随音乐。
 
 [登录自启](#登录时自动跟随) · [视频同款](#视频同款) · [灯效目录](EFFECTS.md) · [English](README.en.md)
 

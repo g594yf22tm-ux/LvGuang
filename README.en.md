@@ -1,6 +1,8 @@
-# DockGlow · 律光
+# DockGlow (律光) | Music Visualizer for the Mac Dock · Final Release
 
 **Make your Mac’s Dock dance to the music.** All 520 effects are free. No account required. Bottom mode is the default.
+
+**[Latest release · v173.1](https://github.com/g594yf22tm-ux/LvGuang/releases/latest)** adds [Open at Login & Follow System Audio](#follow-music-at-login). Turn it on to have your last effect follow the music when you sign in to your Mac.
 
 [At login](#follow-music-at-login) · [In the clips](#effects-in-the-clips) · [Catalog](EFFECTS.md) · [简体中文](README.md)
 
