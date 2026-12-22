@@ -2,7 +2,7 @@
 
 **让 Mac 的 Dock 跟着音乐跳舞。** 520 款灯效免费使用，默认贴底，无需注册。
 
-**[最新正式版 v173.1](https://github.com/g594yf22tm-ux/LvGuang/releases/latest)** 支持「[开机自动启动并跟随系统音乐](#登录时自动跟随)」。开启后，下次登录 Mac 时，律光会用上次选的灯效跟随音乐。
+**[最新正式版 v173.4](https://github.com/g594yf22tm-ux/LvGuang/releases/latest)** 新增「[每首歌随机切换](#每首歌随机切换)」。试试只收藏「蓝泪」和「蝶舞」，听下一首歌时，看海浪变成蝴蝶。
 
 [登录自启](#登录时自动跟随) · [视频同款](#视频同款) · [灯效目录](EFFECTS.md) · [English](README.en.md)
 
@@ -10,11 +10,23 @@
 
 **Apple 芯片 · macOS 14.2+ · Dock 须在底部**
 
-> **macOS 可能拦截启动。** v173.1 仅有临时签名，未获 Developer ID 签名或 Apple 公证，未通过本次 Gatekeeper 检查。遇到安全警告请暂停安装，参阅[安装说明](INSTALL.md)。
+> **macOS 可能拦截启动。** v173.4 仅有临时签名，未获 Developer ID 签名或 Apple 公证，未通过本次 Gatekeeper 检查。遇到安全警告请暂停安装，参阅[安装说明](INSTALL.md)。
 
-<a href="https://github.com/g594yf22tm-ux/LvGuang/releases/download/v173.1/DockGlow-v173.1-macOS-arm64.zip"><img src="media/download-zh.png" alt="免费下载律光 Mac 版 · ZIP · 24.7 MB" width="266"></a>
+<a href="https://github.com/g594yf22tm-ux/LvGuang/releases/download/v173.4/DockGlow-v173.4-macOS-arm64.zip"><img src="media/download-zh.png" alt="免费下载律光 Mac 版 · ZIP · 24.7 MB" width="266"></a>
 
-[正式版 v173.1](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v173.1) · [安装与校验](INSTALL.md) · [SHA-256](https://github.com/g594yf22tm-ux/LvGuang/releases/download/v173.1/DockGlow-v173.1-macOS-arm64.zip.sha256)
+[正式版 v173.4](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v173.4) · [安装与校验](INSTALL.md) · [SHA-256](https://github.com/g594yf22tm-ux/LvGuang/releases/download/v173.4/DockGlow-v173.4-macOS-arm64.zip.sha256)
+
+## 每首歌随机切换
+
+1. 点菜单栏的星光图标，选「热门」试试 74 款精选，也可以在「全部」或「收藏」里用这个功能。当前页至少要有两款灯效。
+2. 打开「跟随系统音乐」上方的 **「每首歌随机切换」**，按提示允许系统音频访问。播放音乐，切到下一首，看看 Dock 和预览里的灯效一起淡入淡出。
+3. 想固定一款，关掉随机即可继续跟随。点 **「停止跟随」** 才会结束本次音频分析。
+
+三个页面分别记住开关，默认关闭，只有当前页生效。随机从整页抽取，搜索不改变范围。列表不变时一轮内不重复，手选的灯效保留到下一首。
+
+![律光 v173.4 热门页，底部依次显示每首歌随机切换、跟随系统音乐和开机自动启动](media/zh.png)
+
+收到新曲目通知并检测到声音后，连续播放的两款灯效会用约 0.2 秒平滑过渡。没有曲目信息时，律光根据静音和声音恢复判断，无缝连播可能漏切，长暂停也可能触发切换。[换歌说明](INSTALL.md#每首歌随机切换) · [隐私说明](PRIVACY.md)
 
 ## 登录时自动跟随
 
@@ -24,8 +36,6 @@
 - 只想停这一次，点 **「停止跟随」**。关闭开关只取消下次自动启动，当前跟随会继续。
 
 跟随时，律光也会在本机分析视频、通话等系统声音。[登录项和权限设置](INSTALL.md#登录时自动跟随) · [隐私说明](PRIVACY.md)
-
-![律光 v173.1 的开关位于面板底部，左侧为蝶舞、星河与枫叶](media/zh.png)
 
 ## 视频同款
 
@@ -131,10 +141,10 @@
 
 ## 你会留下哪一款？
 
-[分享喜欢的灯效编号](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%E5%96%9C%E6%AC%A2%E7%9A%84%E7%81%AF%E6%95%88+%C2%B7+&body=%E6%88%91%E6%9C%80%E5%96%9C%E6%AC%A2%E7%9A%84%E7%81%AF%E6%95%88%E7%BC%96%E5%8F%B7%E6%98%AF+___%0A%E5%B8%B8%E6%90%AD%E9%85%8D%E7%9A%84%E9%9F%B3%E4%B9%90%E9%A3%8E%E6%A0%BC%EF%BC%88%E9%80%89%E5%A1%AB%EF%BC%89%0A%0A%E7%95%99%E8%A8%80%E5%85%AC%E5%BC%80%E5%8F%AF%E8%A7%81%EF%BC%8C%E8%AF%B7%E5%8B%BF%E5%A1%AB%E5%86%99%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%82)，只写三位数字就可以。遇到故障请用[问题反馈](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%5Bv173.1%5D+%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88+%C2%B7+&body=%E9%81%87%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98%EF%BC%9F%E5%B8%8C%E6%9C%9B%E7%9C%8B%E5%88%B0%E4%BB%80%E4%B9%88%E6%95%88%E6%9E%9C%EF%BC%9F%0A%0A%E5%A4%8D%E7%8E%B0%E6%AD%A5%E9%AA%A4%0A1.+%0A%0A%E5%BE%8B%E5%85%89+173.1%EF%BC%88293%EF%BC%89%0AmacOS+%E7%89%88%E6%9C%AC%E5%92%8C%E8%8A%AF%E7%89%87%0ADock+%E4%BD%8D%E7%BD%AE%E4%B8%8E%E8%87%AA%E5%8A%A8%E9%9A%90%E8%97%8F%E7%8A%B6%E6%80%81%0A%E7%81%AF%E6%95%88%E7%BC%96%E5%8F%B7%E3%80%81%E5%A3%B0%E5%9C%BA%E8%AF%95%E5%90%AC%E6%88%96%E8%B7%9F%E9%9A%8F%E7%B3%BB%E7%BB%9F%E9%9F%B3%E4%B9%90%0A%0A%E5%8F%8D%E9%A6%88%E5%85%AC%E5%BC%80%E5%8F%AF%E8%A7%81%EF%BC%8C%E8%AF%B7%E5%8B%BF%E9%99%84%E4%B8%8A%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%81%E5%BD%95%E9%9F%B3%E6%88%96%E6%9C%AA%E6%89%93%E7%A0%81%E7%9A%84%E6%88%AA%E5%9B%BE%E3%80%82)。两种留言都会公开，请隐去个人信息。
+[分享喜欢的灯效编号](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%E5%96%9C%E6%AC%A2%E7%9A%84%E7%81%AF%E6%95%88+%C2%B7+&body=%E6%88%91%E6%9C%80%E5%96%9C%E6%AC%A2%E7%9A%84%E7%81%AF%E6%95%88%E7%BC%96%E5%8F%B7%E6%98%AF+___%0A%E5%B8%B8%E6%90%AD%E9%85%8D%E7%9A%84%E9%9F%B3%E4%B9%90%E9%A3%8E%E6%A0%BC%EF%BC%88%E9%80%89%E5%A1%AB%EF%BC%89%0A%0A%E7%95%99%E8%A8%80%E5%85%AC%E5%BC%80%E5%8F%AF%E8%A7%81%EF%BC%8C%E8%AF%B7%E5%8B%BF%E5%A1%AB%E5%86%99%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%82)，只写三位数字就可以。遇到故障请用[问题反馈](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%5Bv173.4%5D+%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88+%C2%B7+&body=%E9%81%87%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98%EF%BC%9F%E5%B8%8C%E6%9C%9B%E7%9C%8B%E5%88%B0%E4%BB%80%E4%B9%88%E6%95%88%E6%9E%9C%EF%BC%9F%0A%0A%E5%A4%8D%E7%8E%B0%E6%AD%A5%E9%AA%A4%0A1.+%0A%0A%E5%BE%8B%E5%85%89+173.4%EF%BC%88296%EF%BC%89%0AmacOS+%E7%89%88%E6%9C%AC%E5%92%8C%E8%8A%AF%E7%89%87%0ADock+%E4%BD%8D%E7%BD%AE%E4%B8%8E%E8%87%AA%E5%8A%A8%E9%9A%90%E8%97%8F%E7%8A%B6%E6%80%81%0A%E7%81%AF%E6%95%88%E7%BC%96%E5%8F%B7%E3%80%81%E5%A3%B0%E5%9C%BA%E8%AF%95%E5%90%AC%E6%88%96%E8%B7%9F%E9%9A%8F%E7%B3%BB%E7%BB%9F%E9%9F%B3%E4%B9%90%0A%0A%E5%8F%8D%E9%A6%88%E5%85%AC%E5%BC%80%E5%8F%AF%E8%A7%81%EF%BC%8C%E8%AF%B7%E5%8B%BF%E9%99%84%E4%B8%8A%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%81%E5%BD%95%E9%9F%B3%E6%88%96%E6%9C%AA%E6%89%93%E7%A0%81%E7%9A%84%E6%88%AA%E5%9B%BE%E3%80%82)。两种留言都会公开，请隐去个人信息。
 
 喜欢律光的话，欢迎在页面右上角点亮 **Star**。支持完全自愿，所有灯效均可免费使用。
 
-本仓库提供应用下载和展示资料，应用源码未公开。v173.1 不自动检查更新，可到 [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) 查看新版。
+本仓库提供应用下载和展示资料，应用源码未公开。v173.4 不自动检查更新，可到 [Releases](https://github.com/g594yf22tm-ux/LvGuang/releases) 查看新版。
 
 [版本说明](CHANGELOG.md)　·　[隐私说明](PRIVACY.md)　·　[素材署名与许可](CREDITS.md)

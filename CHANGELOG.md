@@ -1,8 +1,22 @@
-# 律光 · DockGlow 173.1
+# 律光 · DockGlow 173.4
 
 [简体中文主页](README.md)　·　[English overview](README.en.md)　·　[灯效目录 / Catalog](EFFECTS.md)
 
-## 开机自动启动与音乐联动
+## 从 v173.1 升级
+
+在「全部」「热门」或「收藏」打开「每首歌随机切换」，律光就会跟随音乐轮换灯效。每页独立设置，默认关闭。搜索不改变抽取范围，整页至少需要两款。列表不变时一轮内不重复。
+
+## 每首歌随机切换
+
+修复了开启「每首歌随机切换」后，新歌开头短暂点亮上一款灯效的问题。
+
+- 收到新曲目通知并检测到声音后，立即开始切换。连续播放时，Dock 和面板预览用约 0.2 秒从上一款过渡到下一款。过渡中再次跳歌，会从眼前的画面继续切换。
+- 仅靠声音判断换歌时，静音后重新响起的声音需要持续约 0.4 秒，之前约为 0.85 秒。确认期间，上一款灯效自然淡出，新歌的节拍不会传给它。
+- 手动选款会立即结束自动过渡。三个页面仍分别保存随机开关。
+
+仅靠声音判断时，律光可能漏掉无缝连播，也可能把长暂停、曲中留白或其他应用的持续声音当成换歌。
+
+## 登录与升级说明
 
 - **新开启**　主面板底部的「开机自动启动并跟随系统音乐」默认关闭。启用成功并取得系统音频权限后，律光会立即切到「跟随系统音乐」，下次登录 Mac 时自动跟随。手动打开应用仍从静音预览开始。
 - **已开启登录项**　升级前或通过系统设置单独开启的登录项，仍只负责打开应用。点「关联音乐」才会自动跟随。macOS 可能要求批准登录项或允许访问系统音频。
@@ -10,7 +24,41 @@
 
 本版保留全部 520 款灯效和 74 款作者精选。首次使用时收藏为空，在同一个 Mac 账户里升级会保留自己的收藏及设置。
 
-## Open at Login and system audio
+## Upgrading from v173.1
+
+Turn on Shuffle by song in All, Popular or Favorites to switch effects with your music. The setting is off by default and saved separately per tab. The whole active tab is used even during search. It needs at least two effects, with no repeats within a round if the list stays the same.
+
+## Shuffle by song
+
+Fixed a brief flash of the previous effect when a new song started with **Shuffle by song** enabled.
+
+- Once DockGlow receives a new track ID and detects audio, it starts switching immediately. During continuous playback, the Dock and preview crossfade over about 0.2 seconds. Skip again mid-transition and the next fade starts from the image currently on screen.
+- When relying on audio alone, DockGlow now waits for about 0.4 seconds of sustained sound after a gap, down from about 0.85 seconds. The outgoing effect fades without reacting to the new beat.
+- Choosing an effect manually ends the transition immediately. The three tabs still remember their shuffle settings independently.
+
+With audio alone, DockGlow may miss gapless transitions or treat a long pause, a quiet passage or sustained audio from another app as a new song.
+
+## Login and upgrade notes
+
+- **New setup**　**Open at Login & Follow System Audio** is off by default. Enabling it in DockGlow starts **Follow system audio** immediately once access is granted and again when you next sign in. A manual launch still opens a silent preview.
+- **Existing login items**　Items added by an earlier version or through macOS still open the app without starting audio analysis. Choose **Link Audio** to opt in. macOS may ask you to approve the login item or grant system audio access.
+- **Stopping**　**Stop listening** ends this session only. Turning off the switch prevents automatic startup next time and keeps the current session running.
+
+All 520 effects and 74 creator picks are included. Favorites start empty on a new profile. Upgrading in the same Mac account preserves your favorites and settings.
+
+---
+
+## v173.1 · 登录时自动跟随 / Follow music at login
+
+### 开机自动启动与音乐联动
+
+- **新开启**　主面板底部的「开机自动启动并跟随系统音乐」默认关闭。启用成功并取得系统音频权限后，律光会立即切到「跟随系统音乐」，下次登录 Mac 时自动跟随。手动打开应用仍从静音预览开始。
+- **已开启登录项**　升级前或通过系统设置单独开启的登录项，仍只负责打开应用。点「关联音乐」才会自动跟随。macOS 可能要求批准登录项或允许访问系统音频。
+- **停止与关闭**　「停止跟随」结束当前跟随，下次登录仍会按设置启动。关闭此开关取消下次自启，当前跟随保持不变。
+
+本版保留全部 520 款灯效和 74 款作者精选。首次使用时收藏为空，在同一个 Mac 账户里升级会保留自己的收藏及设置。
+
+### Open at Login and system audio
 
 - **New setup**　**Open at Login & Follow System Audio** is off by default. Enabling it in DockGlow now starts **Follow system audio** immediately once access is granted and again when you next sign in. A manual launch still opens a silent preview.
 - **Existing login items**　Items added by an earlier version or through macOS still open the app without starting audio analysis. Choose **Link Audio** to opt in. macOS may ask you to approve the login item or grant system audio access.
