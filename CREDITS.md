@@ -2,7 +2,7 @@
 
 [中文主页](README.md)　·　[English](README.en.md)
 
-律光包含插画和实拍两种猫咪外观。插画结合 AI 辅助素材与程序绘制，实拍模式使用下列 14 张照片。下表第一列为 V173.4 搜索编号，第二列为应用内署名文件沿用的原始素材编号。
+律光包含插画和实拍两种猫咪外观。插画结合 AI 辅助素材与程序绘制，实拍模式使用下列 14 张照片。下表第一列为 V174.3 搜索编号，第二列为应用内署名文件沿用的原始素材编号。
 
 The illustrated cats combine AI-assisted artwork and procedural drawing. Photo mode uses the 14 credited images below. The first column is the current search number and the second is the original photo asset number.
 
@@ -30,3 +30,9 @@ The illustrated cats combine AI-assisted artwork and procedural drawing. Photo m
 采用 CC BY-SA 的照片，其透明背景版本及照片动画改编部分继续按对应署名栏中的 CC BY-SA 版本共享。素材 512 的透明背景和动画版本按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 共享。各原图作者及上传者未参与律光开发，也未为律光背书。
 
 The photos are masked, trimmed and scaled proportionally. Assets 510, 512, 517 and 518 retain the supplied transparent backgrounds. Lighting, shadows and scenes are rendered separately. Adaptations of CC BY-SA photos, including the masked and animated photo portions, retain the corresponding ShareAlike licenses. The transparent and animated adaptations of asset 512 use [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The credited contributors do not endorse DockGlow.
+
+## 美短加白 · Paws 057
+
+第 057 款美短加白与同系列美短共用脸部插画底稿。白斑、背纹、四肢、星光与足迹由律光绘制。
+
+Paws shares the facial artwork of the illustrated American Shorthair. DockGlow draws the white markings, tabby coat, animated limbs, spark and paw prints.

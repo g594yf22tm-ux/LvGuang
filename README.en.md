@@ -2,19 +2,31 @@
 
 **Make your Mac’s Dock dance to the music.** All 520 effects are free. No account required. Bottom mode is the default.
 
-**[Latest release · v173.4](https://github.com/g594yf22tm-ux/LvGuang/releases/latest)** adds [Shuffle by song](#shuffle-by-song). Save just Sea Sparkle and Butterflies to Favorites and watch waves turn into butterflies when the next track starts.
+**[Latest release · v174.3](https://github.com/g594yf22tm-ux/LvGuang/releases/latest)** · [Paws chases a spark](#paws-chases-a-spark). Search for **Paws** or **057** to see a tabby chase a spark between your Dock icons.
 
-[At login](#follow-music-at-login) · [In the clips](#effects-in-the-clips) · [Catalog](EFFECTS.md) · [简体中文](README.md)
+[Shuffle by song](#shuffle-by-song) · [At login](#follow-music-at-login) · [In the clips](#effects-in-the-clips) · [Catalog](EFFECTS.md) · [简体中文](README.md)
 
 ![Blue waves, hearts, pixel dancers, golden blossoms, glowing paw prints and a treble clef inside the Dock](media/dock-popular.gif)
 
 **Apple silicon · macOS 14.2+ · Dock at the bottom of the screen**
 
-> **macOS may block launch.** The v173.4 build has an ad hoc signature, lacks Developer ID signing and Apple notarization, and failed its Gatekeeper check. If you see a security warning, stop and read the [installation guide](INSTALL.md#english).
+> **macOS may block launch.** The v174.3 build has an ad hoc signature, lacks Developer ID signing and Apple notarization, and failed its Gatekeeper check. If you see a security warning, stop and read the [installation guide](INSTALL.md#english).
 
-<a href="https://github.com/g594yf22tm-ux/LvGuang/releases/download/v173.4/DockGlow-v173.4-macOS-arm64.zip"><img src="media/download-en.png" alt="Download DockGlow for Mac · ZIP · 24.7 MB" width="282"></a>
+<a href="https://github.com/g594yf22tm-ux/LvGuang/releases/download/v174.3/DockGlow-v174.3-macOS-arm64.zip"><img src="media/download-en.png" alt="Download DockGlow for Mac · ZIP · 25.0 MB" width="282"></a>
 
-[v173.4](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v173.4) · [Install and verify](INSTALL.md#english) · [SHA-256](https://github.com/g594yf22tm-ux/LvGuang/releases/download/v173.4/DockGlow-v173.4-macOS-arm64.zip.sha256)
+[v174.3](https://github.com/g594yf22tm-ux/LvGuang/releases/tag/v174.3) · [Install and verify](INSTALL.md#english) · [SHA-256](https://github.com/g594yf22tm-ux/LvGuang/releases/download/v174.3/DockGlow-v174.3-macOS-arm64.zip.sha256)
+
+## Paws chases a spark
+
+Click the sparkles in the menu bar, choose **All**, press **⌘F**, and search for **057** or **Paws**. Press Return and click **Play demo**. Watch the white-socked tabby chase a spark across your Dock, bat at it and roll over. Lower **Chase pace** to see the glowing paw prints fade after each step.
+
+Search for **cats** to find all **15 effects**. Paws (057) is illustrated only. Cats 415–428 still offer **Art** and **Photo** modes. Each of the 14 cats has five new routines in Art mode, 70 in all. Try **416 American Shorthair** for a game of yarn, or watch **423 Russian Blue** wash its face.
+
+**092 Ballet** now features ten connected steps on the music box, from an opening stretch through leaps and turns to a final curtsy.
+
+![Paws, Milky Way and Maple in Bottom mode alongside the English DockGlow v174.3 panel](media/en.png)
+
+[Upgrade notes](CHANGELOG.md)
 
 ## Shuffle by song
 
@@ -23,8 +35,6 @@
 3. Turn off shuffle to keep the current effect in sync with your music. Choose **Stop listening** to end this audio session.
 
 Each tab remembers its own switch, off by default. Only the active tab is used. Search does not narrow the pool. Effects play once per round if the list stays the same. Manual choices last until the next song.
-
-![Shuffle by song, Follow system audio and Open at Login in DockGlow v173.4](media/en.png)
 
 When the player reports a new track and audio starts, effects crossfade over about 0.2 seconds during continuous playback. Audio alone can miss gapless transitions or mistake a long pause for a new song. [How shuffle works](INSTALL.md#shuffle-by-song) · [Privacy](PRIVACY.md)
 
@@ -141,7 +151,7 @@ This silent loop shows how three effects respond to the same music. Dock icons a
 
 ## Which effect would you keep?
 
-[Share your favorite](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=Favorite+effect+%C2%B7+&body=My+favorite+effect+is+%23___%0AMusic+I+pair+it+with+%28optional%29%0A%0AThis+post+is+public.+Please+leave+out+personal+details.) with just the three-digit ID, or [report a problem](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%5Bv173.4%5D+Problem+-+&body=What+happened%3F+What+did+you+expect%3F%0A%0ASteps+to+reproduce%0A1.+%0A%0ADockGlow+173.4+%28296%29%0AmacOS+version+and+chip%0ADock+position+and+auto-hide%0AEffect+ID+and+mode+%28demo+or+system+audio%29%0A%0APublic+issue.+Please+omit+personal+details%2C+recordings+and+unredacted+screenshots.). Both forms post publicly. Please leave out personal details.
+[Share your favorite](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=Favorite+effect+%C2%B7+&body=My+favorite+effect+is+%23___%0AMusic+I+pair+it+with+%28optional%29%0A%0AThis+post+is+public.+Please+leave+out+personal+details.) with just the three-digit ID, or [report a problem](https://github.com/g594yf22tm-ux/LvGuang/issues/new?title=%5Bv174.3%5D+Problem+-+&body=What+happened%3F+What+did+you+expect%3F%0A%0ASteps+to+reproduce%0A1.+%0A%0ADockGlow+174.3+%28305%29%0AmacOS+version+and+chip%0ADock+position+and+auto-hide%0AEffect+ID+and+mode+%28demo+or+system+audio%29%0A%0APublic+issue.+Please+omit+personal+details%2C+recordings+and+unredacted+screenshots.). Both forms post publicly. Please leave out personal details.
 
 If you enjoy DockGlow, a **Star** helps others find it. Support is optional. All effects are free.
 

@@ -1,8 +1,8 @@
 # 律光 · 520 款灯效 / Effect catalog
 
-[律光](README.md)　·　[DockGlow](README.en.md)　·　[V173.4](CHANGELOG.md)
+[律光](README.md)　·　[DockGlow](README.en.md)　·　[V174.3](CHANGELOG.md)
 
-在「全部」页按 ⌘F，输入三位编号并按回车。热门栏为 V173.4 随版作者精选排名，空白表示未列入本期精选。全部灯效都可贴底，悬浮栏的 ✓ 表示还可贴在 Dock 的上沿。
+在「全部」页按 ⌘F，输入三位编号并按回车。热门栏为 V174.3 随版作者精选排名，空白表示未列入本期精选。全部灯效都可贴底，悬浮栏的 ✓ 表示还可贴在 Dock 的上沿。
 
 Choose **All**, press ⌘F, type a three-digit ID and press Return. Popular lists the 74 creator picks bundled with this version. All effects support Bottom. A check mark means Float is also available.
 
@@ -68,7 +68,7 @@ Choose **All**, press ⌘F, type a three-digit ID and press Return. Popular list
 | 054 | 灯塔 | Lighthouse |  | ✓ |
 | 055 | 天鹅 | Swans |  | ✓ |
 | 056 | 松林 | Pines | 45 | ✓ |
-| 057 | 鳐鱼 | Manta Rays |  |  |
+| 057 | 美短加白 | American Shorthair & White |  | ✓ |
 | 058 | 冰川 | Glacier |  | ✓ |
 | 059 | 绿洲 | Oasis |  | ✓ |
 | 060 | 海鹦 | Puffin |  | ✓ |
